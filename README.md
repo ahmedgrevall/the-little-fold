@@ -1,15 +1,9 @@
 # The Little Fold
 
-Next.js 16 / React 19 / TypeScript / Tailwind CSS 4 website starter.
+Six-page editorial hospitality website. Next.js 16, React 19, TypeScript and Tailwind CSS 4.
 
-## Development
+Run `npm install` then `npm run dev`. Run `npm run build` for production verification. Deploy via Vercel.
 
-Use Node.js 22 or newer. Run `npm install`, then `npm run dev`. Open http://localhost:3000. Run `npm run build` to check the production build.
+Routes: /, /about, /stays, /explore, /journal, /contact.
 
-## Deployment
-
-Import this repository into Vercel using its Next.js preset.
-
-## Before launch
-
-Confirm business description, accommodation details, images, contact details and booking provider. The landscape is an original decorative CSS illustration, not a property photo. Booking is not enabled.
+Landscape photographs are external Unsplash inspiration images, not verified accommodation photography. Replace with approved local images and confirm image usage before launch. Confirm property details, booking provider and contact channels. No live booking or enquiry form is connected.
